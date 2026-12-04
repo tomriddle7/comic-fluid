@@ -1,0 +1,20 @@
+name: 기능 제안 / 개선 의견
+description: 추가되었으면 하는 기능이나 사용성 개선 아이디어를 남겨주세요.
+title: "[제안] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 어떤 기능이나 개선을 원하시나요?
+      placeholder: 예) 서재에서 제목순·최근 열람순으로 정렬할 수 있으면 좋겠습니다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 사용 상황 또는 참고 사례 (선택)
+      description: 어떤 상황에서 불편하셨는지, 참고할 만한 다른 뷰어 동작이 있다면 함께 적어주세요.
+    validations:
+      required: false
