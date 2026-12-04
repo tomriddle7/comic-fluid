@@ -95,4 +95,62 @@
 | `Cmd + D` | `Ctrl + D` | 한 쪽 보기 ↔ 두 쪽 보기 전환 |
 | `Cmd + B` | `Ctrl + B` | 현재 페이지 책갈피 추가 / 해제 |
 | `F11` | `F11` | 전체화면 전환 |
-| `Esc` / `Cmd + L` | `Esc` / `Ctrl + L
+| `Esc` / `Cmd + L` | `Esc` / `Ctrl + L` | 책 닫기 (서재로 돌아가기) |
+| 마우스 우클릭 | 마우스 우클릭 | 빠른 설정 및 책갈피 메뉴 열기 |
+
+<a id="faq"></a>
+
+## 자주 묻는 질문 및 보안 안내
+
+<details>
+<summary><strong>Windows에서 "Windows의 PC 보호" 경고(SmartScreen)가 뜹니다</strong></summary>
+
+베타 버전은 아직 유료 코드 서명이 적용되지 않아 SmartScreen 경고가 표시될 수 있습니다.
+
+1. 파란색 경고 창 왼쪽의 **`추가 정보`** 를 클릭합니다.
+2. 아래에 나타나는 **`실행`** 버튼을 눌러 앱을 시작합니다.
+
+</details>
+
+<details>
+<summary><strong>macOS에서 "확인되지 않은 개발자" 또는 "손상되었기 때문에 열 수 없습니다"가 뜹니다</strong></summary>
+
+베타 버전은 Apple 공증이 적용되지 않아 최초 실행 시 Gatekeeper 차단이 발생할 수 있습니다.
+
+1. 경고 창에서 **`완료`** 또는 **`취소`** 를 누릅니다.
+2. **`시스템 설정` → `개인정보 보호 및 보안`** 하단에서 Comic Fluid 옆 **`확인 없이 열기`** 를 클릭합니다.
+3. *"손상되었기 때문에 열 수 없습니다"* 메시지가 뜬다면 **터미널(Terminal)**에서 아래 명령어를 입력한 뒤 다시 실행해 주세요.
+
+~~~bash
+xattr -cr "/Applications/Comic Fluid.app"
+~~~
+
+</details>
+
+<details>
+<summary><strong>다운로드한 파일의 무결성(SHA-256)은 어떻게 확인하나요?</strong></summary>
+
+각 릴리스 페이지에 첨부된 `SHA256SUMS.txt` 값과 아래 명령어 출력값을 비교할 수 있습니다.
+
+**Windows (PowerShell)**
+~~~powershell
+Get-FileHash .\comic-fluid-windows-x64.zip -Algorithm SHA256
+~~~
+
+**macOS (터미널)**
+~~~bash
+shasum -a 256 ~/Downloads/ComicFluid-macos-arm64.dmg
+~~~
+
+</details>
+
+<details>
+<summary><strong>7Z, LZH, TXT 포맷이나 Linux 버전도 지원 예정인가요?</strong></summary>
+
+네이티브 `libarchive` 기반의 `7Z`·`LZH` 지원과 Linux 데스크톱 빌드를 순차적으로 준비하고 있습니다. 추가 요청은 [Issues](https://github.com/tomriddle7/comic-fluid/issues)에 남겨주세요.
+
+</details>
+
+---
+
+[릴리스](https://github.com/tomriddle7/comic-fluid/releases) · [버그 제보](https://github.com/tomriddle7/comic-fluid/issues/new?template=bug_report.yml) · [기능 제안](https://github.com/tomriddle7/comic-fluid/issues/new?template=feature_request.yml) · [전체 이슈](https://github.com/tomriddle7/comic-fluid/issues)
