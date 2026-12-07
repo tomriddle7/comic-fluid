@@ -59,6 +59,31 @@
 
 **Comic Fluid** brings image folders, comic archives, PDFs, and EPUBs together in a lightweight desktop viewer. With auto-hiding bars, per-book layout preferences, and background archive decoding, it stays out of your way so you can focus on reading.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/library.png" alt="Comic Fluid Library" width="100%" /><br />
+      <sub><strong>Library &amp; Recent Books</strong> — Drag-and-drop opening &amp; automatic resume</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/comic_spread.png" alt="Comic Fluid Two-Page Spread" width="100%" /><br />
+      <sub><strong>Comic &amp; PDF Spread</strong> — Dual-page view with LTR / RTL reading support</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/epub_reader.png" alt="Comic Fluid EPUB Reader" width="100%" /><br />
+      <sub><strong>EPUB Customization</strong> — 6 themes, typography, line height &amp; content width</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/viewer_controls.png" alt="Comic Fluid Quick Controls and Bookmarks" width="100%" /><br />
+      <sub><strong>Distraction-Free Controls</strong> — Auto-hiding bars, per-book settings &amp; bookmarks</sub>
+    </td>
+  </tr>
+</table>
+
 ## Quick Start
 
 1. **Download** the latest package for your OS from the buttons above or [Releases](https://github.com/tomriddle7/comic-fluid/releases/latest).

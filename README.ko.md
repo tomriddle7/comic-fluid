@@ -59,6 +59,31 @@
 
 **Comic Fluid**는 만화책, PDF, EPUB 전자책을 방해 없이 읽을 수 있도록 만든 데스크톱 뷰어입니다. 자동 숨김 UI, 도서별 개별 설정, 백그라운드 압축 해제 엔진으로 대용량 파일도 부드럽게 넘길 수 있습니다.
 
+## 스크린샷
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/library.png" alt="Comic Fluid 서재 화면" width="100%" /><br />
+      <sub><strong>서재 및 최근 읽은 책</strong> — 드래그 앤 드롭 열기 및 마지막 페이지 이어보기</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/comic_spread.png" alt="Comic Fluid 만화 두 쪽 보기" width="100%" /><br />
+      <sub><strong>만화 · PDF 두 쪽 보기</strong> — 좌→우 / 우→좌 읽기 방향 및 양면 보기</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/epub_reader.png" alt="Comic Fluid EPUB 전자책 보기" width="100%" /><br />
+      <sub><strong>EPUB 맞춤 보기</strong> — 6종 배경 테마, 글자 크기·줄간격·본문 폭 조절</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/viewer_controls.png" alt="Comic Fluid 빠른 설정 및 책갈피" width="100%" /><br />
+      <sub><strong>방해 없는 컨트롤</strong> — 자동 숨김 상·하단 바, 도서별 설정 및 다중 책갈피</sub>
+    </td>
+  </tr>
+</table>
+
 ## 빠른 시작
 
 1. 상단 버튼 또는 [최신 릴리스](https://github.com/tomriddle7/comic-fluid/releases/latest)에서 운영체제에 맞는 파일을 내려받습니다.
